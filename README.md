@@ -20,3 +20,12 @@ Compile using the Makefile:
 
 ```bash
 make
+```
+
+## Usage
+
+Run the program from the project root directory:
+
+```bash
+./uart_terminal [device_path] [baud_rate] [timeout_ms] [select/poll]
+```
